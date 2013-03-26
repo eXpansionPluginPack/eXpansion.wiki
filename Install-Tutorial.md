@@ -101,3 +101,72 @@ phpPath=/usr/bin/php
 </pre>
 Save and quit.
 
+## Configuration
+
+Just grab the example <code>config.ini</code> file below and edit it to suit your needs. The file should be placed at <code>Manialive/config/config.ini</code>. 
+
+Remember also to copy <code>config-eXp-admins.ini</code> from the eXpansion package root to config directory. 
+
+### Example config.ini
+<pre>
+;------------------
+; Admins
+;------------------
+; edit and add your server admins here, to enable more admins remove the starting ";" and just add more lines.
+
+manialive.admins[] = 'reaby'
+manialive.admins[] = 'oliverde8'
+
+;------------------
+; ManiaLive
+;------------------
+
+; where is located the dedicated server for manialive command line options (default is ManiaLive root)
+; config.dedicatedPath = /path/to/dedicated 
+
+;------------------
+; Dedicated Server
+;------------------
+
+;server.timeout = 5
+
+server.host = '127.0.0.1'
+server.port = '5001'
+server.password = 'SuperAdmin'
+ 
+;------------------
+; Database
+;------------------
+
+database.enable = true
+database.host = '127.0.0.1'
+database.port = 3306
+database.username = 'manialive'
+database.password = 'manialive'
+database.database = 'manialive'
+database.type = 'MySQL'
+ 
+;----------------------
+; Plugins configuration
+;----------------------
+
+manialive.plugins[] = 'eXpansion\Core'
+manialive.plugins[] = 'eXpansion\AdminGroups'
+manialive.plugins[] = 'eXpansion\Database'
+
+manialive.plugins[] = 'eXpansion\Adm'
+manialive.plugins[] = 'eXpansion\Chat'
+manialive.plugins[] = 'eXpansion\Chat_Admin'
+manialive.plugins[] = 'eXpansion\CheckpointCount'
+manialive.plugins[] = 'eXpansion\Emotes'
+manialive.plugins[] = 'eXpansion\LocalRecords'
+; manialive.plugins[] = 'eXpansion\Dedimania'
+manialive.plugins[] = 'eXpansion\ManiaExchange'
+manialive.plugins[] = 'eXpansion\Maps'
+manialive.plugins[] = 'eXpansion\Menu'
+manialive.plugins[] = 'eXpansion\Notifications'
+manialive.plugins[] = 'eXpansion\PersonalMessages'
+manialive.plugins[] = 'eXpansion\Players'
+manialive.plugins[] = 'eXpansion\Widgets_PersonalBest'
+manialive.plugins[] = 'eXpansion\Widgets_Record'
+</pre>
