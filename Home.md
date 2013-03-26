@@ -1,6 +1,6 @@
 Welcome to the eXpansion wiki!
 
 ## Tutorials
-Setup tutorial
+[Setup Tutorial](https://github.com/eXpansionPluginPack/eXpansion/wiki/Install-Tutorial)
 
 ## Guides
