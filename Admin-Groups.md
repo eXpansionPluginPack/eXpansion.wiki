@@ -8,7 +8,7 @@ In order to do this it groups players in multiple groups.
 
 ## Permission List
 A short description of what does a permission. 
-* **group_admin : **tt
+* **group_admin : ** tt
 * **map_restart  : **
 * **map_next : **
 * **map_skip : **
