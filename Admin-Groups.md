@@ -4,7 +4,8 @@ eXpansion plugin pack comes with it's own administration groups and permission s
 In order to do this it groups players in multiple groups. 
 * **ManiaLive Admins** These players have all the permissions in eXpansion pack. They can only be added or removed throught the main config file of ManiaLive. They are automatically added to the _Master Admins_ group
 * **Master Admins** Have all permissions, you can't remove a permission from this group. All _ManiaLive Admins_ are added to this group automatically and can't be removed.
-* **Other Groups** Must be defined by you, you can define the name and the the permissions you may wan't to give. *
+* **Other Groups** Must be defined by you, you can define the name and the the permissions you may wan't to give. 
+
 ## Permission List
 A short description of what does a permission. 
 * **group_admin : **
