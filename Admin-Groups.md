@@ -8,30 +8,30 @@ In order to do this it groups players in multiple groups.
 
 ## Permission List
 A short description of what does a permission. 
-* **group_admin :** tt
-* **map_restart  : **
-* **map_next : **
-* **map_skip : **
-* **player_black  : **
-* **player_ban : **
-* **player_ignore : **
-* **player_kick : **
-* **player_spec : **
-* **server_admin : **
-* **server_dedistop : **
-* **server_manialive : **
-* **server_name : **
-* **server_comment : **
-* **server_password : **
-* **server_specpwd : **
-* **server_refpwd : **
-* **server_maxplayer  : **
-* **server_maxspec : **
-* **server_chattime : **
-* **server_refmode : **
-* **server_vote : **
-* **game_gamemode : **
-* **game_settings : **
-* **map_skip : **
-* **map_next : **
-* **map_roundEnd : **
+* **group_admin :** Permission to add and remove admins, and add and remove groups. Also equired permissions to change permissions of the groups
+* **map_restart  :** Replay the current map
+* **map_next :** Skip current Track
+* **map_skip :** Skip current Track
+* **player_black  :** Add a player to the black list
+* **player_ban :** Ban a player from the server
+* **player_ignore :** Ignore a server
+* **player_kick :** Kick a player from the server
+* **player_spec :** Forcing a player spectator
+* **server_admin :** Other Permissions for server settings
+* **server_dedistop :** Stop's the dedicated server
+* **server_manialive :** Stop's ManiaLive
+* **server_name :** Change the name of the server
+* **server_comment :** Change the comment of the server
+* **server_password :** Change the player pasword of the server
+* **server_specpwd :** Change the spectator password of the server
+* **server_refpwd :** Change the referee password
+* **server_maxplayer  :** Change the max number of players
+* **server_maxspec :** Change the max number of spectators
+* **server_chattime :** Changes the chat time
+* **server_refmode :** Change referee mode
+* **server_vote :** Allows cancle of the vote
+* **game_gamemode :** Change of the gamemode is alliwed
+* **game_settings :** Changing of the game settins
+* **map_skip :** Skip track
+* **map_next :** Skip track
+* **map_roundEnd :** Force end Round
