@@ -63,7 +63,8 @@ server.password = 'SuperAdmin'
 in 90% of the situations you need only to configure you port number. All the values here excpept the host can be found in the dedicated configuration file you used to start your dedicated server. 
 
 Now we need to configure the database. 
-```; Connection configuration
+```
+; Connection configuration
 database.host = '127.0.0.1'
 database.port = 3306
 database.username = 'exp_server1'
