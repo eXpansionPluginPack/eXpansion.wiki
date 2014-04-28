@@ -1,10 +1,14 @@
 Welcome to the eXpansion wiki!
 
 # Installation Tutorials
+## Basic Installation
 * [Install on Windows](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows)
 * [Install on Linux](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux)
 
 * [Multi Server](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi)
+
+## Installation for developpers
+* [Install on Windows](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-git)
 
 # Administrator Guides
 * [Administrator guide](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups)
