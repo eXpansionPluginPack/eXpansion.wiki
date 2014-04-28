@@ -88,9 +88,9 @@ You might be wondering, but I haven't set up any plugins or anything? well don't
 ## Run 
 
 Before running you need to make a last change. Open the run.bat file and replace 
-`php bootstrap.php `
+```php bootstrap.php ```
 by
-`c:/xampp/php/php.exe `
+```c:/xampp/php/php.exe ```
 or whatever path leads to your php executable. 
 
 Just double click on run.bat and you should be running a next generation controller(or sinking). 
