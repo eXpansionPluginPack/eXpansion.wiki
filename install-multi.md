@@ -2,7 +2,7 @@ It is interesting to use one installation of ManiaLive for multiple servers. Thi
 But many settings stays the same, the list of plugins, visual modifications and so on. 
 
 Manialive allows you to do this quite easily, first of all you need to stop to use the default
-./run
+> ./run
 command as it doesen’t support what we are going to do. Instead create a new file named run1.sh or run1.bat on windows. 
 Once we are finished this will run the first server. 
 
