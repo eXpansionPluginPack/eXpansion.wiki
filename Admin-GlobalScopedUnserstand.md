@@ -1,3 +1,4 @@
+# Global & Scoped Variables
 What is global settings, and what is scoped settings. 
 
 When we decided to get the settings in game we have encountered a problem, some settings you will need to do for each server, as the dedimania login and code. But other settings as chat color codes you will probably wish to share across all servers. 
