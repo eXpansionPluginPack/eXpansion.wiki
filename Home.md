@@ -12,5 +12,8 @@ Welcome to the eXpansion wiki!
 # Administrator Guides
 * [Administrator guide](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups)
 
+## Configuration Guides
+* [Widget Positioning](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
+
 # Developpers Guides
 * [Admin Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/ADeveloppers-:-Admin-Groups)
