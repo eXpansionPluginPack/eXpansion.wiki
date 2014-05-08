@@ -10,7 +10,9 @@ Welcome to the eXpansion wiki!
 * [Install on Windows](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-git)
 
 # Administrator Guides
+* [Global & Scoped Variables](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand)
 * [Administrator guide](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups)
+
 
 ## Configuration Guides
 * [Widget Positioning](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
