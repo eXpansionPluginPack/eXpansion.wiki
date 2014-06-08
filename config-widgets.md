@@ -1,6 +1,6 @@
 #Widget Positioning
 We allow the position of nearly all widgets to be configured by the server admin, but it is important to note that the configuration of the player is the first choice that will be made and that this configuration is global for all eXpansion servers running the same version. 
-It is also important to understand that even through the user might not have customized his widgets their position are stored in their game, so once he rejoins your server if you change the positions of the widgets he will need to reset his hud to see the positions you have set up
+It is also important to understand that even through the user might not have customized his widgets their position are stored in their game, so once he rejoins your server if you change the positions of the widgets he will need to reset his hud to see the positions you have set up unless you enforce your positions. 
 
 ## Introduction
 ### Intelligent Positioning
