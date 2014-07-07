@@ -14,7 +14,7 @@ A function is called by the user, you wan't to prevent it, and at the same time 
 #### Exemple
 ```
 public function matchSettings($login) {
-	if($this->callPublicMethod('eXpansion\AdminGroups', 'getPermission', $login, 'game_settings')){
+	if($this->callPublicMethod('ManiaLivePLugins\\eXpansion\\AdminGroups\\AdminGroups', 'getPermission', $login, Permission::game_settings')){
 		$window = Gui\Windows\MatchSettings::Create($login);
 		$window->setTitle('Match Settings');
 		$window->centerOnScreen();
@@ -90,4 +90,11 @@ class Time_ms extends \ManiaLivePlugins\eXpansion\AdminGroups\types\absChecker{
 		return 'use time in format %variable%m:ss';
 	}
 }
+```
+
+# Note
+While using this classes the way we put above you need to use the fallowing code in the header of your code : 
+```
+use ManiaLivePlugins\eXpansion\AdminGroups\AdminGroups;
+use ManiaLivePlugins\eXpansion\AdminGroups\Permission;
 ```
