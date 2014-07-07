@@ -19,3 +19,4 @@ Welcome to the eXpansion wiki!
 
 # Developpers Guides
 * [Admin Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)
+* [i18n Support](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
