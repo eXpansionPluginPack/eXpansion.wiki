@@ -18,4 +18,4 @@ Welcome to the eXpansion wiki!
 * [Widget Positioning](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
 
 # Developpers Guides
-* [Admin Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/ADeveloppers-:-Admin-Groups)
+* [Admin Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)
