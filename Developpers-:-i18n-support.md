@@ -5,18 +5,21 @@ First of all you need to define your language files in order to define the trans
 
 ## Creating the translations
 You will place you translation files in the messages directory of your plugin. So for my test plugin this will be `libraries/ManiaLivePlugins/oliverde/test/messages`. In this folder you will need to create one txt file for each language. Let say we will do translations for french and english. So we create 2 files
-```en.txt
+```
+en.txt
 fr.txt
 ```
 
 And now let say that our plugin sends a Hello World to the connecting players. We will put this content in the files
 **en.txt**
-```Hello World
+```
+Hello World
 Hello World
 ```
 
 **fr.txt**
-```Hello World
+```
+Hello World
 Bonjour le Monde
 ```
 
@@ -25,13 +28,15 @@ In this part we will consider you have already read the tutorial about how to cr
 Create the MetaData & You plugin file. 
 
 Now we will send a message to the player on player connect, so we will catch the onPlayerConnect($login) event . 
-```public function onPlayerConnect($login){
+```
+public function onPlayerConnect($login){
      $this->connection->chatSend(__('Hello World', $login), $login);
 }
 ```
 And you are right this is complicated, we are passing login as argument 2 times. Another problem of this is future use. You can't redirect chats that uses this system in order to show it in a nice window instead for exemple. So we will use what the BasicPlugin class of eXPansion offers us
 
-```public function onPlayerConnect($login){
+```
+public function onPlayerConnect($login){
      $this->exp_chatSendServerMessage('Hello World', $login);
 }
 ```
@@ -41,12 +46,14 @@ Now that we have a plugin that will say Hello World to all connecting players we
 
 First of all let change the translation files : 
 **en.txt**
-```Hello %s
+```
+Hello %s
 Hello %s
 ```
 
 **fr.txt**
-```Hello World
+```
+Hello World
 Bonjour %s
 ```
 
@@ -54,7 +61,8 @@ We will observe the use of %s that actually is used by the php [sprintf](http://
 
 We will also modify our code to look like the fallowing
 
-```public function onPlayerConnect($login){
+```
+public function onPlayerConnect($login){
      $this->exp_chatSendServerMessage('Hello World', $login, array($this->getPlayer($login)->nickName);
 }
 ```
