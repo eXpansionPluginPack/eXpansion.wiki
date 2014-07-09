@@ -69,7 +69,7 @@ public function onPlayerConnect($login){
 }
 ```
 
-This way we define our variables, you may use %1, %2 when the order of the variables might change in different translations. 
+This way we define our variables, you may use %1$s, %1$s when the order of the variables might change in different translations. 
 
 #  Multilingual announcement
 Actually nothing changes, and that is the nice part about it, we provide the abstraction that make it easier for you to send those messages. 
