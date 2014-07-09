@@ -1,22 +1,24 @@
-Welcome to the eXpansion wiki!
+#Welcome to eXpansion Wiki
 
-# Installation Tutorials
-## Basic Installation
-* [Install on Windows](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows)
-* [Install on Linux](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux)
-* [Multi Server Installation](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi)
+### Installation
+<strong>Installation How to's for eXpansion</strong> <br>completing this will guide you thought setting up basic server environment for the add-on. After finishing the installation tutorial, head on to Master Administrator guides, it's recommended to read and complete the first steps after installation!
+<li> [[Install guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows]]
+<li> [[Install guide for Linux|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux]] 
+<li> [[Run multiple servers with same installation and database|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi]]
 
-## Installation for developpers
-* [Install on Windows](https://github.com/eXpansionPluginPack/eXpansion/wiki/install-git)
+### Master Administrators
+These documents will help you as a master admin to understand how the add-on works and manages your server.
 
-# Administrator Guides
-* [Global & Scoped Variables](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand)
-* [Administrator guide](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups)
+<li> [[First steps after installation|https://github.com/eXpansionPluginPack/eXpansion/wiki/admin-guide]]
+<li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
+<li> [[How to add/remove and manage admins using admin groups|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups]]
 
+### Advanced Configuration Guides
+<li> [Disable moving widgets, and force server administrator defined positions](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
 
-## Configuration Guides
-* [Widget Positioning](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
+### Guides and examples for developers
+In case you would like to author a plugin using expansion add-on, here some help to get started with.
 
-# Developpers Guides
-* [Admin Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)
-* [i18n Support](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
+<li> [[Developer installation guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-git]]<br>
+<li> [AdminGroups and Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)<br>
+<li> [how to add multilingual support for your plugin](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
