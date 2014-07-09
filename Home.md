@@ -1,7 +1,7 @@
 #Welcome to eXpansion Wiki
 
 ### Installation
-<strong>Installation How to's for eXpansion</strong> <br>completing this will guide you thought setting up basic server environment for the add-on. After finishing the installation tutorial, head on to Master Administrator guides, it's recommended to read and complete the first steps after installation!
+Completing this will guide you thought setting up basic server environment for the add-on to run. After finishing the installation tutorial, head on to Master Administrator guides, it's recommended to read and complete the first steps after installation!
 <li> [[Install guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows]]
 <li> [[Install guide for Linux|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux]] 
 <li> [[Run multiple servers with same installation and database|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi]]
