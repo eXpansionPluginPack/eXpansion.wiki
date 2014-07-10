@@ -19,6 +19,6 @@ These documents will help you as a master admin to understand how the add-on wor
 ### Guides and examples for developers
 In case you would like to author a plugin using expansion add-on, here some help to get started with.
 
-<li> [[Developer installation guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-git]]<br>
+<li> [[Your first eXpansion plugin|https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-First plugin]]<br>
 <li> [AdminGroups and Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)<br>
 <li> [how to add multilingual support for your plugin](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
