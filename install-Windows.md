@@ -52,7 +52,7 @@ Once inside the newly created folder you can start configuring expansion.
 
 Configuring eXpansion is extremely simple. It should not take you longer than 10 minutes to get this running at this point.
 
-Open the `config.ini` file that is in the config directory. If in doesen't exist copy the `example-config.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
+Goto config directory and make a copy the `config.defaut.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
 
 You will configure your dedicated settings in the part of the file that looks like this
 ```
