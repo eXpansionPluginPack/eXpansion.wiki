@@ -46,13 +46,13 @@ Click the little <code>Go</code> button at bottom right and we now are set up fo
 
 Extract the newly downloaded archive on your server. 
 
-Once inside the newly created you can start configuring expansion. 
+Once inside the newly created folder you can start configuring expansion. 
 
 ## Configuration
 
 Configuring eXpansion is extremely simple. It should not take you longer than 10 minutes to get this running at this point.
 
-Open the `config.ini` file that is in the config directory. If in doesen't exist copty the `exemple-config.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
+Open the `config.ini` file that is in the config directory. If in doesen't exist copy the `example-config.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
 
 You will configure your dedicated settings in the part of the file that looks like this
 ```
@@ -64,7 +64,7 @@ server.port = 5001
 server.user = 'SuperAdmin'
 server.password = 'SuperAdmin'
 ```
-in 90% of the situations you need only to configure you port number. All the values here excpept the host can be found in the dedicated configuration file you used to start your dedicated server. 
+in 90% of the situations you need only to configure you port number. All the values here except the host can be found in the dedicated configuration file you used to start your dedicated server. 
 
 Now we need to configure the database. 
 ```
