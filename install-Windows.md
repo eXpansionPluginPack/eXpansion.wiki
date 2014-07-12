@@ -21,7 +21,7 @@ Find file named `php.ini` and use Notepad++ to edit the file contents. You may a
 To set up MySQL databases, please launch your web-browser and type-in following address: [http://127.0.0.1/phpmyadmin](http://127.0.0.1/phpmyadmin)
 
 Once logged in:
-Click <code>privileges</code>
+Click <code>Users</code>
 Click <code>add a new User</code>
 
 If you are setting up multiple servers, a good naming idea might be:
