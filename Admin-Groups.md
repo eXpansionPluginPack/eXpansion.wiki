@@ -47,14 +47,14 @@ Group Inherit Image
 You can now close the window it is done, the group will inherit the permissions of the other group.
 
 ## Changing permissions 
-After a while you have observed that the [i]VIP Members[/i] abuses their right to mute people; you would like to remove this permission from them. 
-On the **Admin Groups page** click on permissions of [i]VIP Members[/i]. Search for the player mute permission. First remove the check on the **inherit **checkbox then be sure the **permission **checkbox is unchecked. 
+After a while you have observed that the **VIP Member**s abuses their right to mute people; you would like to remove this permission from them. 
+On the **Admin Groups page** click on permissions of **VIP Members**. Search for the player mute permission. First remove the check on the **inherit** checkbox then be sure the **permission** checkbox is unchecked. 
 
 Group permissions Image
 
 You are done. All other permissions will still be inherited by Operator group but not the player mute permission. 
 
-[h1]Configuration options[/h1]
+# Configuration options
 
 this plugin will generate automatically admins configuration file at ```config\<serverlogin>_admins.ini<```
 please don't edit it manually.
