@@ -24,7 +24,7 @@ or use the fallowing command :
 On the **Admin Groups page** you can see a list of different Admin Groups. **Master Admin** group can't be deleted, it is the group that has all the permissions, and the group where all ManiaLive admins are automatically added. 
 
 ## Adding Admins
-Just click on **Players **on the **Admin Groups page** of the group into which you want to add a player. 
+Just click on **Players** on the **Admin Groups page** of the group into which you want to add a player. 
 A new page with the player list will appear. Write the login of the user on the input box on top and press **Add**. 
 
 Add Player Image
