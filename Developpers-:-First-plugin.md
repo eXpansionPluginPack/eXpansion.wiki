@@ -42,17 +42,294 @@ We now should have a working plugin that does nothing. To test it out, restart e
 It is important to extend BasicPlugin of eXpansion and not the Plugin type from ManiaLive. Our plugin type extends the ManiaLive plugin types and by doing so will allow the plugin to have ingame configuration, translations and most importantly it will allow the plugin management system that loads & unloads the plugin depending on the game mode and title to work. 
 
 I would like to note that ManiaLive plugins do work with little modifications on eXPansion but they will not be supported by the plugin management system and the in game configuration. 
-
 # Listening to events
+There is 2 way to for listening to events, the first methods will allow you to start listening to events without having to write to much code. Those events are let say the base events, the events that will always exist. Events like onBeginMap, onPlayerConnect is part of those events.
+
+In short this will allow us to listen to Dedicated server events and to manialive events, as well as to some new events eXpansion has added to the system. We start by the basic Dedicated events.
 
 ## The dedicated events
+Those are the events that you will find in any other controller. To start to listen to those events in the exp_onReady() function you will need to call `$this->enableDedicatedEvents();`
+
+Once you activate this the dedicated event methods of you plugin will be called. Yes you have defined no methods, but empty methods have been defined for you. Here is the list of all methods the dedicated events will call with their parameters : 
+```
+	/**
+	 * Method called when a Player join the server
+	 * @param string $login
+	 * @param bool $isSpectator
+	 */
+	function onPlayerConnect($login, $isSpectator);
+	/**
+	 * Method called when a Player quit the server
+	 * @param string $login
+	 */
+	function onPlayerDisconnect($login, $disconnectionReason);
+	/**
+	 * Method called when a Player chat on the server
+	 * @param int $playerUid
+	 * @param string $login
+	 * @param string $text
+	 * @param bool $isRegistredCmd
+	 */
+	function onPlayerChat($playerUid, $login, $text, $isRegistredCmd);
+	/**
+	 * Method called when a Answer to a Manialink Page
+	 * difference with previous TM: this is not called if the player doesn't answer, and thus '0' is also a valid answer.
+	 * @param int $playerUid
+	 * @param string $login
+	 * @param int $answer
+	 */
+	function onPlayerManialinkPageAnswer($playerUid, $login, $answer,array $entries);
+	/**
+	 * Method called when the dedicated Method Echo is called
+	 * @param string $internal
+	 * @param string $public
+	 */
+	function onEcho($internal, $public);
+	/**
+	 * Method called when the server starts
+	 */
+	function onServerStart();
+	/**
+	 * Method called when the server stops
+	 */
+	function onServerStop();
+	/**
+	 * Method called when the Race Begin
+	 */
+	function onBeginMatch();
+	/**
+	 * Method called when the Race Ended
+	 * struct of SPlayerRanking is a part of the structure of Maniaplanet\DedicatedServer\Structures\Player object
+	 * struct SPlayerRanking
+	 * {
+	 *	string Login;
+	 *	string NickName;
+	 *	int PlayerId;
+	 *	int Rank;
+	 * [for legacy TrackMania modes also:
+	 *	int BestTime;
+	 *	int[] BestCheckpoints;
+	 *	int Score;
+	 *	int NbrLapsFinished;
+	 *	double LadderScore;
+	 * ]
+	 * }
+	 * @param SPlayerRanking[] $rankings
+	 * @param int|SMapInfo $winnerTeamOrMap Winner team if API version >= 2012-06-19, else the map
+	 */
+	function onEndMatch($rankings, $winnerTeamOrMap);
+	/**
+	 * Method called when a map begin
+	 * @param SMapInfo $map
+	 * @param bool $warmUp
+	 * @param bool $matchContinuation
+	 */
+	function onBeginMap($map, $warmUp, $matchContinuation);
+	/**
+	 * Method called when a map end
+	 * @param SPlayerRanking[] $rankings
+	 * @param SMapInfo $map
+	 * @param bool $wasWarmUp
+	 * @param bool $matchContinuesOnNextMap
+	 * @param bool $restartMap
+	 */
+	function onEndMap($rankings, $map, $wasWarmUp, $matchContinuesOnNextMap, $restartMap);
+	/**
+	 * Method called on Round beginning
+	 */
+	function onBeginRound();
+	/**
+	 * Method called on Round ending
+	 */
+	function onEndRound();
+	/**
+	 * Method called when the server status change
+	 * @param int StatusCode
+	 * @param string StatsName
+	*/
+	function onStatusChanged($statusCode, $statusName);
+
+	/**
+	 * Method called when a player cross a checkPoint
+	 * @param int $playerUid
+	 * @param string $login
+	 * @param int $timeOrScore
+	 * @param int $curLap
+	 * @param int $checkpointIndex
+	*/
+	function onPlayerCheckpoint($playerUid, $login, $timeOrScore, $curLap, $checkpointIndex);
+	/**
+	 * Method called when a player finish a round
+	 * @param int $playerUid
+	 * @param string $login
+	 * @param int $timeOrScore
+	*/
+	function onPlayerFinish($playerUid, $login, $timeOrScore);
+	/**
+	 * Method called when there is an incoherence with a player data
+	 * @param int $playerUid
+	 * @param string $login
+	*/
+	function onPlayerIncoherence($playerUid, $login);
+	/**
+	 * Method called when a bill is updated
+	 * @param int $billId
+	 * @param int $state
+	 * @param string $stateName
+	 * @param int $transactionId
+	*/
+	function onBillUpdated($billId, $state, $stateName, $transactionId);
+	/**
+	 * Method called server receive data
+	 * @param int $playerUid
+	 * @param string $login
+	 * @param base64 $data
+	*/
+	function onTunnelDataReceived($playerUid, $login, $data);
+	/**
+	 * Method called when the map list is modified
+	 * @param int $curMapIndex
+	 * @param int $nextMapIndex
+	 * @param bool $isListModified
+	*/
+	function onMapListModified($curMapIndex, $nextMapIndex, $isListModified);
+	/**
+	 * Method called when player info changed
+	 * @param SPlayerInfo $playerInfo
+	*/
+	function onPlayerInfoChanged($playerInfo);
+	/**
+	 * Method called when the Flow Control is manual
+	 * @param string $transition
+	*/
+	function onManualFlowControlTransition($transition);
+	/**
+	 * Method called when a vote change of State
+	 * @param string $stateName can be NewVote, VoteCancelled, votePassed, voteFailed
+	 * @param string $login the login of the player who start the vote if empty the server start the vote
+	 * @param string $cmdName the command used for the vote
+	 * @param string $cmdParam the parameters of the vote
+	 */
+	function onVoteUpdated($stateName, $login, $cmdName, $cmdParam);
+	/**
+	 * @param string
+	 * @param string
+	 */
+	function onModeScriptCallback($param1, $param2);
+
+	/**
+	 * Method called when the player in parameter has changed its allies
+	 * @param string $login
+	 */
+	function onPlayerAlliesChanged($login);
+```
 
 ## Manialive events
+Among easy events we might listen to is the controllers run events. We have basically 3 events. preLoop, postLoop and onTick.
+
+First of all let understand how the communication with the dedicated works. Manialive is in a infinite loop, at the begining of the loop it will trigger the PreeLoop even. Once the event has been sent, manialive will get all the events the dedicated return. As it gets those events it will trigger new events.
+
+Once all the events has been triggerd, the postLoop event is triggered. This post loop announces the end of the retrival of a pack of the dedicated server events. 
+Between the postLoop and PreLoop Manialive will sleep for a bit in order not to overload the dedicated and to keep your cpu cool.
+
+The definition of those 3 functions are : 
+```
+	function onInit();
+	function onRun();
+	function onPreLoop();
+	function onPostLoop();
+	function onTerminate();
+```
+
+## Script events
+Since Shootmania we have the script game modes that has appeared in ManiaPlanet, expansion distinguish it self by handling those events as well as the legacy events. We are transforming those Script events to easy to use manialive events.
+
+To use those events you will need to :
+
+And here is the interface of all the events :
+```
+    function LibXmlRpc_BeginMatch($number);
+
+    function LibXmlRpc_LoadingMap($number);
+
+    function LibXmlRpc_BeginMap($number);
+
+    function LibXmlRpc_BeginSubmatch($number);
+
+    function LibXmlRpc_BeginRound($number);
+
+    function LibXmlRpc_BeginTurn($number);
+
+    function LibXmlRpc_EndTurn($number);
+
+    function LibXmlRpc_EndRound($number);
+
+    function LibXmlRpc_EndSubmatch($number);
+
+    function LibXmlRpc_EndMap($number);
+
+    function LibXmlRpc_EndMatch($number);
+
+    function LibXmlRpc_BeginWarmUp();
+
+    function LibXmlRpc_EndWarmUp();
+
+    /* storm common */
+
+    function LibXmlRpc_Rankings($array);
+
+    function LibXmlRpc_Scores($MatchScoreClan1, $MatchScoreClan2, $MapScoreClan1, $MapScoreClan2);
+
+    function LibXmlRpc_PlayerRanking($rank, $login, $nickName, $teamId, $isSpectator, $isAway, $currentPoints, $zone);
+
+    function WarmUp_Status($status);
+
+    function LibAFK_IsAFK($login);
+
+    function LibAFK_Properties($idleTimelimit, $spawnTimeLimit, $checkInterval, $forceSpec);
+
+    /* tm common */
+
+    function LibXmlRpc_OnStartLine($login);
+
+    function LibXmlRpc_OnWayPoint($login, $blockId, $time, $cpIndex, $isEndBlock, $lapTime, $lapNb, $isLapEnd);
+
+    function LibXmlRpc_OnGiveUp($login);
+
+    function LibXmlRpc_OnRespawn($login);
+
+    function LibXmlRpc_OnStunt($login, $points, $combo, $totalScore, $factor, $stuntname, $angle, $isStraight, $isReversed, $isMasterJump);
+```
 
 ## Custom events
+The number of events that be thrown and catch is limitless, and some of our plugins will throw their own events. To get an event you will need to use the Manialive Dispatcher. Let first get the instance of the dispacther. 
+``` 
+/** @var ManiaLive/libraries/event/Dispatcher $dispatcher **/
+$dispatcher = ManiaLive/libraries/event/Dispatcher::getInstance(); 
+```
 
-#  Some more basic knowledge
+I have added phpdoc in order to have autocompletation on the `$dispatcher` variable. Now that we have our Dispatcher we can register for any event. Let register for onNewRecord.
+```
+$dispatcher->register(....., $this);
+```
+
+To understand what function this will call you will need to check the LocalRecords event listener interface `...\...`
+
+# Some more basic knowledge
+Another great feature manialive offers and that expansion uses in force and extends is the cached data.
 
 ## The storage
+In any plugin we have acces to 
+`
+$this->storage
+`
+This variable contains list of maps, server information, player list and player information and many more important information. If you need an information instead of fetching it throught the dedicated connection try and see if it isn't in the storage already. This will allow your plugin to be faster. 
+Unecessary connections to the dedicated will slow down all the system. If the information is missing check the next storage class :)
+
+## The expansion storage
+When we started to code eXpansion we have noticed very fast that some important elements weren't stored and that we needed to do some important work on some elements.
+
+The expansion storage variable will allow you to access the current title, the map base some other information :
 
 ## the dedicated connection
+When all fails and you find no method to get an information or to do an action you will need to directly use the dedicated connection. you will find that the connection is available in all plugins `$this->connection`
