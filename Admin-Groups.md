@@ -39,15 +39,15 @@ Add Group Image
 You have created a new group. New groups has no permissions by default. 
 
 ## Inheriting permissions 
-Let's know say you want to create a new group [i]VIP Members[/i] to whom you want to give the same permissions as a [i]Operator[/i]. You may redefine the permissions manually of use the inheritance. 
-On the **Admin Groups page** click on **Inheritance **of the [i]VIP Members[/i] group you have created. It will open a new window. On this window just search for the [i]Operator [/i]group and check the checkbox. 
+Let's know say you want to create a new group **VIP Members** to whom you want to give the same permissions as a **Operator**. You may redefine the permissions manually of use the inheritance. 
+On the **Admin Groups page** click on **Inheritance **of the **VIP Members** group you have created. It will open a new window. On this window just search for the **Operator** group and check the checkbox. 
 
 Group Inherit Image
 
 You can now close the window it is done, the group will inherit the permissions of the other group.
 
 ## Changing permissions 
-After a while you have observed that the **VIP Member**s abuses their right to mute people; you would like to remove this permission from them. 
+After a while you have observed that the **VIP Members** abuses their right to mute people; you would like to remove this permission from them. 
 On the **Admin Groups page** click on permissions of **VIP Members**. Search for the player mute permission. First remove the check on the **inherit** checkbox then be sure the **permission** checkbox is unchecked. 
 
 Group permissions Image
