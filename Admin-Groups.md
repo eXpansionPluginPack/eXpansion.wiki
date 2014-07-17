@@ -1,7 +1,7 @@
 Admin groups is a plugin that will intercept all admin commands in order to check if a user has required privileges to use that command. 
 The plug-in will also allow you to manage all your admins and their permissions easily. You don't need to modify complicated config files or commands you just use it like you would use any other desktop application. 
 
-To be able to use this you first need to be admin yourself, the easiest way to do this is to add yourself to the admin list of **manialive **itself. If you are using Manialive you must have done this already. Just add this line in the config : 
+To be able to use this you first need to be admin yourself, the easiest way to do this is to add yourself to the admin list of **manialive **itself. Just add this line in the config : 
 ``` manialive.admins[] = 'your login'```
 
 Once an admin just start manialive and join your server.  On your server use the fallowing command : 
