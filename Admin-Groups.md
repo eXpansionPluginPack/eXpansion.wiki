@@ -2,15 +2,25 @@ Admin groups is a plugin that will intercept all admin commands in order to chec
 The plug-in will also allow you to manage all your admins and their permissions easily. You don't need to modify complicated config files or commands you just use it like you would use any other desktop application. 
 
 To be able to use this you first need to be admin yourself, the easiest way to do this is to add yourself to the admin list of **manialive **itself. Just add this line in the config : 
+``` 
+manialive.admins[] = 'your login'
+```
 
-``` manialive.admins[] = 'your login'```
+Once an admin just start manialive and join your server. You may acces the admin groups window with 
+**right click** anywhere on the screen
+![](https://raw.githubusercontent.com/eXpansionPluginPack/eXpansion/959b9ba790e836c72bcd8890cb65454a598bfa38/Gui/Gfx/wikicontent/096/Menu.jpg)
 
-Once an admin just start manialive and join your server.  On your server use the fallowing command : 
-```/admin groups```
+Select **Server Main** in the menu
+![](https://raw.githubusercontent.com/eXpansionPluginPack/eXpansion/959b9ba790e836c72bcd8890cb65454a598bfa38/Gui/Gfx/wikicontent/096/ServerMain.jpg)
+Now click on Admin Groups : 
 
 ![](https://raw.githubusercontent.com/eXpansionPluginPack/eXpansion/959b9ba790e836c72bcd8890cb65454a598bfa38/Gui/Gfx/wikicontent/096/AdminGroups.jpg)
 
-Don't worry this is the last command you will use :D
+or use the fallowing command : 
+```
+/admin groups
+```
+
 On the **Admin Groups page** you can see a list of different Admin Groups. **Master Admin** group can't be deleted, it is the group that has all the permissions, and the group where all ManiaLive admins are automatically added. 
 
 ## Adding Admins
