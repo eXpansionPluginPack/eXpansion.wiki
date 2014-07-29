@@ -42,13 +42,17 @@ We now should have a working plugin that does nothing. To test it out, restart e
 It is important to extend BasicPlugin of eXpansion and not the Plugin type from ManiaLive. Our plugin type extends the ManiaLive plugin types and by doing so will allow the plugin to have ingame configuration, translations and most importantly it will allow the plugin management system that loads & unloads the plugin depending on the game mode and title to work. 
 
 I would like to note that ManiaLive plugins do work with little modifications on eXPansion but they will not be supported by the plugin management system and the in game configuration. 
+
 # Listening to events
 There is 2 way to for listening to events, the first methods will allow you to start listening to events without having to write to much code. Those events are let say the base events, the events that will always exist. Events like onBeginMap, onPlayerConnect is part of those events.
 
 In short this will allow us to listen to Dedicated server events and to manialive events, as well as to some new events eXpansion has added to the system. We start by the basic Dedicated events.
 
 ## The dedicated events
-Those are the events that you will find in any other controller. To start to listen to those events in the exp_onReady() function you will need to call `$this->enableDedicatedEvents();`
+Those are the events that you will find in any other controller. To start to listen to those events in the exp_onReady() function you will need to call 
+```
+$this->enableDedicatedEvents();
+```
 
 Once you activate this the dedicated event methods of you plugin will be called. Yes you have defined no methods, but empty methods have been defined for you. Here is the list of all methods the dedicated events will call with their parameters : 
 ```
@@ -241,10 +245,18 @@ The definition of those 3 functions are :
 	function onTerminate();
 ```
 
+To start listening to those events you will need to enable their listeners : 
+```
+$this->enableApplicationEvents();
+```
+
 ## Script events
 Since Shootmania we have the script game modes that has appeared in ManiaPlanet, expansion distinguish it self by handling those events as well as the legacy events. We are transforming those Script events to easy to use manialive events.
 
-To use those events you will need to :
+To use those events you will need to activate script events on your plugin : 
+```
+$this->enableScriptEvents()
+```
 
 And here is the interface of all the events :
 ```
@@ -302,6 +314,8 @@ And here is the interface of all the events :
 ```
 
 ## Custom events
+
+### Listening to Custom events
 The number of events that be thrown and catch is limitless, and some of our plugins will throw their own events. To get an event you will need to use the Manialive Dispatcher. Let first get the instance of the dispacther. 
 ``` 
 /** @var ManiaLive/libraries/event/Dispatcher $dispatcher **/
@@ -310,10 +324,94 @@ $dispatcher = ManiaLive/libraries/event/Dispatcher::getInstance();
 
 I have added phpdoc in order to have autocompletation on the `$dispatcher` variable. Now that we have our Dispatcher we can register for any event. Let register for onNewRecord.
 ```
-$dispatcher->register(....., $this);
+$dispatcher->registerManiaLivePlugins\eXpansion\LocalRecords\Events\Event::getClass(), this);
 ```
 
-To understand what function this will call you will need to check the LocalRecords event listener interface `...\...`
+Events are defined by the class name, this allows them to be unique and not have multiple plugins using same events name by mistake. 
+
+To understand what function this will call you will need to check the LocalRecords event listener interface `ManiaLivePlugins\eXpansion\LocalRecords\Events\Listener`
+
+### Triggering Custom events
+
+In your custom plugin you may want to trigger your own events, this is basically simple to do but requires some patience. 
+
+First of all we will create an Event Class whose job will be to call the methods of the listeners with the correct arguments. 
+
+Then we will create a listener interface to allow people that will use our system to know which methods with which parameters they need to have in their plugin. 
+
+Finally we will dispatch our event. 
+
+But first let us decide what our event will do; we will dispatch an event when the plugin is ready. 
+
+#### Let's create a new class to dispatch the events : 
+```
+namespace ManiaLivePlugins\oliverde8\test\Event;
+
+class Event extends ...{
+
+
+}
+```
+
+Now we will create 1 event, for that we will create a constant : 
+```
+const PLUGIN_READY = 0; 
+```
+
+We will need to store the parameters of the event somewhere so let us add a parameter.
+```
+const PLUGIN_READY = 0; 
+```
+
+We need variable to store parameters. 
+```
+    protected $params;
+```
+
+And we need a constructor to get the parameters and the event name
+
+```
+function __construct($onWhat) {
+	parent::__construct($onWhat);
+	$params = func_get_args();
+	array_shift($params);
+	$this->params = $params;
+}
+```
+
+And now we create the dispatcher function : 
+```
+function fireDo($listener) {
+	$p = $this->params;
+	switch ($this->onWhat) {
+	    case self::ON_NEW_READY: $listener->exemple_isReady($p[0], $p[1]);
+		break;
+	}
+}
+```
+
+We have 2 parameters send with our event. 
+
+#### Creating a listener
+We will create a simple interface. 
+
+```
+namespace ManiaLivePlugins\oliverde8\test\Event;
+
+interface Listener{
+	/**
+	 * Method called when exemple plugin is ready
+	 * 
+	 * @param string $name the name of the plugin
+	 * @param int $randomValue a random value
+         */
+	public function exemple_isReady($name, $randomValue);
+}
+```
+
+#### Dispatching the event
+
+in exp_onReady we will use the dispatcehr
 
 # Some more basic knowledge
 Another great feature manialive offers and that expansion uses in force and extends is the cached data.
