@@ -12,17 +12,17 @@ The hook event will pass to your listener function "the hook", an object that yo
 ### A Simple exemple
 Sometime we do also use hooks on our own system, it is easier and cleaner then to use if/else to check if another plugin is loaded. A simple hook we have created is in the Map suggestion plugin, it changes the MX window in order to replace the queu the map button with a wish map button. And here is how it is done : 
 
-* First we need to implement the listener * So let our plugin implement.
+* **First we need to implement the listener** So let our plugin implement.
 ```
 ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons_Event
 ```
 
-* Now we need to listen for the hook * we may do this in the onReady method
+* **Now we need to listen for the hook** we may do this in the onReady method
 ```
 ManiaLive\Event\Dispatcher::register(ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons::getClass(), $this);
 ```
 
-* And most importatly the listening function * If you use an IDE it should tell you about it and even create it for you. 
+* **And most importatly the listening function** If you use an IDE it should tell you about it and even create it for you. 
 ```
 /**
  *
@@ -46,7 +46,7 @@ public function hook_ManiaExchangeListButtons($buttons, $login)
 }
 ```
 
-* Finally you need to remeber that your plugin might be unloaded * so in exp_onUnload you just need to unregister the hook, the event.
+* **Finally you need to remeber that your plugin might be unloaded** so in exp_onUnload you just need to unregister the hook, the event.
 ```
 Dispatcher::remove(ListButtons::getClass(), $this);
 ```
@@ -60,7 +60,7 @@ Of course like all solutions it has it's drawbacks and musn't be abused of.
 
 ## Mania exchnage window : List of buttons
 This hooks allows you to add/remove buttons from the maniaexchange search window.  
-* Hook Event : * ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons
-* Hook Listener : * ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons_Event
+* **Hook Event : ** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons
+* **Hook Listener : ** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons_Event
 
 ## More hooks to come 
