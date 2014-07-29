@@ -60,7 +60,7 @@ Of course like all solutions it has it's drawbacks and musn't be abused of.
 
 ## Mania exchnage window : List of buttons
 This hooks allows you to add/remove buttons from the maniaexchange search window.  
-* **Hook Event : ** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons
-* **Hook Listener : ** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons_Event
+* **Hook Event :** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons
+* **Hook Listener :** ManiaLivePlugins\eXpansion\ManiaExchange\Hooks\ListButtons_Event
 
 ## More hooks to come 
