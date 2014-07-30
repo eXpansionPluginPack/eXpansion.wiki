@@ -9,10 +9,8 @@ There is a few ways to go around this, first of them is > gamemode/title or the 
 ### Disabling Custom Hud
 The second way around is to disable custom hud positions, twhen you do this, the player won’t be able to hide or move the widgets whatever setting he did on other servers will still be stored but they will be ignored to use your settings. It is interesting to activate the setting while positionning the widgets in order not to have to reset your own hud setting everytime you make a change in the settings. 
 
-Disabling custom huds is done with the fallowing setting, 
-```
-\ManiaLivePlugins\eXpansion\Gui\Config.disablePersonalHud = 1
-```
+Disabling custom huds is done with disable hud setting in the eXpansion setting page in the Look & Feel tab. 
+
 ### Who needs to position widgets
 Briefly there can be 2 usage to using this positioning system; you are playing on a game mode title for which eXpansion wasn’t set up for, so you define better positions. This is the case for ShootMania for exemple for which positions has only been defined for the title and no particularity was defined for gamemodes. 
 The second usage is if you deactivate the custom huds, then you can show to the players the hud you wish set up as you wish. 
