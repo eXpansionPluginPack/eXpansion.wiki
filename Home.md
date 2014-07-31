@@ -8,21 +8,23 @@ Completing this will guide you thought setting up basic server environment for t
 
 ### Master Administrators
 These documents will help you as a master admin to understand how the add-on works and manages your server.
-
 <li> [[First steps after installation|https://github.com/eXpansionPluginPack/eXpansion/wiki/admin-guide]]
-<li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
 <li> [[How to add/remove and manage admins using admin groups|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups]]
 <li> [[Using & Debug AutoUpdate|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin---Using-&-Debug-AutoUpdate]]
 
+### Plugins
+<li> [[MusicBox tutorial|https://github.com/eXpansionPluginPack/eXpansion/wiki/plugins-musicbox]]
+
 ### Advanced Configuration Guides
 <li> [Disable moving widgets, and force server administrator defined positions](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
+<li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
 
 ### Guides and examples for developers
 In case you would like to author a plugin using expansion add-on, here some help to get started with.
 
 <li> [[Your first eXpansion plugin|https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-First plugin]]<br>
 <li> [AdminGroups and Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)<br>
-<li> [how to add multilingual support for your plugin](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
+<li> [How to add multilingual support for your plugin](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
 
 ### Documentation
 <li> [[Hooks|https://github.com/eXpansionPluginPack/eXpansion/wiki/Documentation-:-Hooks]]<br>
