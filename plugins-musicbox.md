@@ -3,8 +3,8 @@ Adding music to your server couldn't be easier!
 
 1. Create new folder for musics to be added your trackmania server `c:\tm_music\`
 2. Place music what you want to hear at server (.ogg files) to the folder
-3. MusicBox manager can be found at `Tools/MusicBoxManager` folder at `expansion` base folder.
-4. Run MusicBoxManager 
+3. MusicBox manager can be found at `Tools/MusicManager` folder at `expansion` base folder.
+4. Run MusicManager 
 5. select `[File]` --> `[Import]` 
 6. select your music folder for example `c:\tm_music`
 7. edit file descriptions, if metadata is missing for the music files
