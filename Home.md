@@ -12,6 +12,7 @@ These documents will help you as a master admin to understand how the add-on wor
 <li> [[First steps after installation|https://github.com/eXpansionPluginPack/eXpansion/wiki/admin-guide]]
 <li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
 <li> [[How to add/remove and manage admins using admin groups|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups]]
+<li> [[Using & Debug AutoUpdate|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin---Using-&-Debug-AutoUpdate]]
 
 ### Advanced Configuration Guides
 <li> [Disable moving widgets, and force server administrator defined positions](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
