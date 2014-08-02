@@ -19,6 +19,10 @@ These documents will help you as a master admin to understand how the add-on wor
 <li> [Disable moving widgets, and force server administrator defined positions](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
 <li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
 
+### FAQ
+* **[eXpansion-won't-start-after-update](https://github.com/eXpansionPluginPack/eXpansion/wiki/Faq-:-eXpansion-won't-start-after-update), what do I do?**
+
+
 ### Guides and examples for developers
 In case you would like to author a plugin using expansion add-on, here some help to get started with.
 
