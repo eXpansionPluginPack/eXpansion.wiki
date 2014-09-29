@@ -91,11 +91,11 @@ Before running you need to make a last change. Make copy of the run.default.bat 
 
 edit and replace 
 ```
-php bootstrap.php %*
+php bootstrapper.php %*
 ```
 by
 ```
-c:\xampp\php\php.exe bootstrap.php %*
+c:\xampp\php\php.exe bootstrapper.php %*
 ```
 or whatever path leads to your php executable. 
 
