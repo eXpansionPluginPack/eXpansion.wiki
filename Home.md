@@ -21,7 +21,7 @@ These documents will help you as a master admin to understand how the add-on wor
 
 ### FAQ
 * **[eXpansion-won't-start-after-update](https://github.com/eXpansionPluginPack/eXpansion/wiki/Faq-:-eXpansion-won't-start-after-update), what do I do?**
-
+* **[eXpansion Analytics](https://github.com/eXpansionPluginPack/eXpansion/wiki/Faq-:-analytics), what is it?**
 
 ### Guides and examples for developers
 In case you would like to author a plugin using expansion add-on, here some help to get started with.
