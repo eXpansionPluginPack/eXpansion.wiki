@@ -1,12 +1,26 @@
 # Install Tutorial
 ## Environment for Debian-based Linux 
 
-Installing a server environment to Debian-based Linux, like Ubuntu is quite easy. You can do it via terminal or using synaptic package manager with graphical interface. This instructions will use terminal commands to guide you though the installation process. If you prefer to use graphical environment, just search for the packages and install them with synaptic or other application installer.
+Installing a server environment to Debian-based Linux, like Ubuntu is quite easy. You can do it via terminal or using synaptic package manager with graphical interface. This instructions will use terminal commands to guide you though the installation process..
 
-To install the needed software, type the following lines at terminal:
+You will need following packages, please use your package manager to install them:
+```
+apache2 
+mysql-server
+mysql-client
+php5
+php5-cli
+php5-mysql
+php5-curl
+php5-sqlite
+phpmyadmin
+libapache2-mod-php5
+```
+
+If you know you can use apt-get to install, here is the commands for you:
 <pre>
 sudo apt-get update
-sudo apt-get install apache2 mysql-server mysql-client php5 php5-cli php5-mysql php5-curl php5-sqlite phpmyadmin 
+sudo apt-get install apache2 mysql-server mysql-client php5 php5-cli php5-mysql php5-curl php5-sqlite phpmyadmin libapache2-mod-php5
 </pre>
 
 Enter your password and it installs all the needed applications for you.
@@ -48,7 +62,8 @@ Once inside the newly created directory run the fallowing command to allow linux
 
 Configuring eXpansion is extremely simple. It should not take you longer than 10 minutes to get this running at this point.
 
-Open the `config.ini` file that is in the config directory. If in doesen't exist copty the `exemple-config.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
+Open the `config.ini` file that is in the config directory. If in doesn't exist: 
+copy the `exemple-config.ini` and rename it as `config.ini`. We are going to edit only 7 lines. 
 
 You will configure your dedicated settings in the part of the file that looks like this
 ```
@@ -71,23 +86,23 @@ database.username = 'exp_server1'
 database.password = '123456'         ;bad exemple
 database.database = 'exp_server1'
 ```
-Here you will only need to change `username`, `password`, and `database name`. If you have being fallowing this tutorial from the begining your username and database name should be `exp_server1`.
+Here you will only need to change `username`, `password`, and `database name`. If you have being fallowing this tutorial from the beginning your username and database name should be `exp_server1`.
 
-Finally you need to add 1 master admin to your configuration. You will be able to add more admins in game. The admin added here is the 'God Admin' he can't be removed ingame. 
+Finally you need to add 1 master admin to your configuration. You will be able to add more admins in game. The admin added here is the special 'Super Master Admin' he can't be removed ingame. 
 ```
 manialive.admins[] = 'yourloginhere'
 ```
 just replace the `yourloginhere `by your login and you are done with the configuration. 
 
-You might be wondering, but I haven't set up any plugins or anything? well don't worry, eXpansion will load plugins compatible with your gamemode and title. Some plugins needs to be activated seperately but we are working in an ingame tool to do this and meanwhile we will write a simple tutorial as well. 
+You might be wondering, but I haven't set up any plugins or anything? well don't worry, eXpansion will load plugins compatible with your gamemode and title. Some plugins needs to be activated separately but we are working in an ingame tool to do this and meanwhile we will write a simple tutorial as well. 
 
 ## Run 
 
-Now you may run the fallowing command to start the server : 
+Now you may run the following command to start the server : 
 `./run --start`
 
 You may stop eXpansion in game with the fallowing command
 `/admin stop exp`
 
-or by using the fallowing command in the terminal
+or by using the following command in the terminal
 `./run --stop`
