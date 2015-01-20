@@ -11,13 +11,13 @@ Adding music to your server couldn't be easier!
 8. select `[File]` --> `[Save]`
 9. Upload your music folder to web provider (ftp, sftp, scp, whatever)
 10. test that the music files and index.csv are accessible by visiting your uploaded music folder..
-   (or see example of the files at [[http://reaby.kapsi.fi/ml/musictest]])
+   (or see example of the files at [[http://reaby.kapsi.fi/ml/music]])
 11. go to expansion settings at game either using chat commmand `/adm settings` or using menu
-12. click `MusicBox` tab and enter the music folder address to the input box example: `http://reaby.kapsi.fi/ml/musictest` and save
+12. click `MusicBox` tab and enter the music folder address to the input box example: `http://reaby.kapsi.fi/ml/music` and save
 13. start musicbox plugin and skip map once
 
 note:
-in case you don't have windows or for some reason don't want to run musicmanager you can create the music index.csv file manually, see example at [[http://reaby.kapsi.fi/ml/musictest/index.csv]]
+in case you don't have windows or for some reason don't want to run musicmanager you can create the music index.csv file manually, see example at [[http://reaby.kapsi.fi/ml/music/index.csv]]
 
 note 2:
 You can edit easily the file with excel or openoffice calc
