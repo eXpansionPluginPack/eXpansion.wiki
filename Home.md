@@ -32,3 +32,6 @@ In case you would like to author a plugin using expansion add-on, here some help
 
 ### Documentation
 <li> [[Hooks|https://github.com/eXpansionPluginPack/eXpansion/wiki/Documentation-:-Hooks]]<br>
+
+### For eXpansion team only !!
+* **[eXpansion Analytics ES Templates]()**
