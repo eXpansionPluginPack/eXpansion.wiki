@@ -34,4 +34,4 @@ In case you would like to author a plugin using expansion add-on, here some help
 <li> [[Hooks|https://github.com/eXpansionPluginPack/eXpansion/wiki/Documentation-:-Hooks]]<br>
 
 ### For eXpansion team only !!
-* **[eXpansion Analytics ES Templates]()**
+* **[eXpansion Analytics ES Templates](https://github.com/eXpansionPluginPack/eXpansion/wiki/eXpansion-Analytics-Elasticsearch-Templates)**
