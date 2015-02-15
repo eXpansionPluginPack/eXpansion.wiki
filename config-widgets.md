@@ -18,7 +18,12 @@ The second usage is if you deactivate the custom huds, then you can show to the 
 ## Changing the positions
 So how to set up the widgets? Well you will to id in the config.ini , you will need to use the fallowing syntax
 ```
-\ManiaLivePlugins\eXpansion\Gui\Widgets.WidgetNameCamelCase[‘title or gamemode’].varName = “value”
+\ManiaLivePlugins\eXpansion\Gui\Widgets.WidgetNameCamelCase_varName["title or gamemode"]= "value"
+```
+
+We can chnage the DonatePanel's posX by just adding this code
+```
+\ManiaLivePlugins\eXpansion\Gui\Widgets.DonatePanel_posX["default"] = 0
 ```
 
 When the settings are searched for a widget first the **script name **will be checked, then the **gamemode**, and last the **game title**. Note that scripts like `TimeAttack.Script.txt` will automatically work as the legacy TimeAttack script mode. If you precise the script name you will overide the previous setting.  
