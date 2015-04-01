@@ -65,3 +65,8 @@ Like the previous setting, but will allow to set up the constant number of top p
 * DedimaniaPanel
 * LocalRecordsPanel
 * LiveRankingsPanel
+
+#### Example Title, Game mode & script
+* 1, 2 : for legacy modes and their script equivalent
+* TimeAttack.Script.txt : For just script mode time attack
+* TMStadium : For stadium mode
