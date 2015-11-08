@@ -29,6 +29,7 @@ In case you would like to author a plugin using expansion add-on, here some help
 <li> [[Your first eXpansion plugin|https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-First plugin]]<br>
 <li> [AdminGroups and Permissions](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-Admin-Groups)<br>
 <li> [How to add multilingual support for your plugin](https://github.com/eXpansionPluginPack/eXpansion/wiki/Developpers-:-i18n-support)
+<li>[How to use color codes](Developpers-:-Chat-Colors)
 
 ### Documentation
 <li> [[Hooks|https://github.com/eXpansionPluginPack/eXpansion/wiki/Documentation-:-Hooks]]<br>
