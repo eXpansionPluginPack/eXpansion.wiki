@@ -12,6 +12,9 @@ These documents will help you as a master admin to understand how the add-on wor
 <li> [[How to add/remove and manage admins using admin groups|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-Groups]]
 <li> [[Using & Debug AutoUpdate|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin---Using-&-Debug-AutoUpdate]]
 
+### Server Administrators
+<li> [[Chat commands list|https://github.com/eXpansionPluginPack/eXpansion/wiki/admin-chatcommands]]
+
 ### Plugins
 <li> [[MusicBox tutorial|https://github.com/eXpansionPluginPack/eXpansion/wiki/plugins-musicbox]]
 
