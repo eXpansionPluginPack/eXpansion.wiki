@@ -1,0 +1,294 @@
+{|
+| colspan="4"|Player commands
+|-
+|rowspan="12"|/adm
+|kick
+|login
+|-
+|ignore
+|login
+|-
+|unignore
+|login
+|-
+|quest
+|login
+|-
+|unguest
+|login
+|-
+|ban
+|login
+|-
+|unban
+|login
+|-
+|black
+|login
+|-
+|unblack
+|login
+|-
+|spec
+|login
+|-
+|play
+|login
+|-
+|}
+
+
+{|
+| colspan="4"|Legacy gamemode settings
+|-
+|rowspan="8"|/adm
+|skip
+|none
+|skips a map
+|-
+|res
+|none
+|restarts a map
+|-
+|mode
+|(ta, rounds, cup, team, laps)
+|-
+|er
+|none
+|ends the round
+|}
+
+{|
+| colspan="4"|Player lists
+|-
+|rowspan="8"|/adm
+|clear banlist
+|none
+|-
+|clear blacklist
+|
+|-
+|clear guestlist
+|
+|-
+|clear ignorelist
+|
+|-
+|get banlist
+|
+|-
+|get guestlist
+|
+|-
+|get ignorelist
+|
+|}
+
+
+{|
+| colspan="4"|Various infos and windows
+|-
+|rowspan="8"|/adm
+|netstat
+|none
+|opens ip and ping infos
+|-
+|planets
+|none
+|-
+|pay
+|{login} {amount}
+|sends planets from server to login
+|-
+|shuffle
+|none
+|-
+|help
+|none
+|shows admin help window
+|}
+
+{|
+| colspan="4"|Server
+|-
+|rowspan="8"|/adm
+|name
+|"new server name"
+|-
+|comment
+|"new server comment"
+|-
+|pass
+|"new server pass"
+|-
+|spectpass
+|"new spectator pass"
+|-
+|setrefpwd
+|"new referee pass"
+|-
+|maxplayers
+|{number}
+|-
+|chattime
+|{mm:ss}
+|-
+|sethideserver
+|{boolean}
+|}
+
+{|
+| colspan="4"|Dedicated Server
+|-
+|rowspan="8"|/adm
+|stop dedi
+|none
+|-
+|stop exp
+|none
+|-
+|restart exp
+|none
+|-
+|settings
+|none
+|}
+
+
+{|
+| colspan="4"|Game mode: TA
+|-
+|rowspan="8"|/ta
+|limit
+|mm:ss
+|sets new timelimit
+|-
+|time
+|mm:ss
+|sets new timelimit
+|-
+|dynamic
+|{number}
+|sets dynamic timelimit (author time multiplier)
+|-
+|wu
+|mm:ss
+|warmup duration
+|}
+
+{|
+| colspan="4"|Game mode: Laps
+|-
+|rowspan="8"|/laps
+|limit
+|mm:ss
+|sets new timelimit
+|-
+|nb
+|{number}
+|sets new laps number
+|-
+|wu
+|mm:ss
+|warmup duration
+|}
+
+{|
+| colspan="4"|Game mode: Rounds
+|-
+|rowspan="10"|/rounds
+|limit
+|{number}
+|sets new timelimit
+|-
+|newrules
+|{boolean}
+|sets if to use new rules
+|-
+|fto
+|mm:ss
+|set finish timeout
+|-
+|res
+|none
+|restart and reset scores
+|-
+|skip
+|none
+|skip and reset scores
+|}
+
+{|
+| colspan="4"|Game mode: cup
+|-
+|rowspan="8"|/cup
+|limit
+|{number}
+|sets points limit
+|-
+|rounds
+|{number}
+|sets rounds per map
+|-
+|nbwin
+|{number}
+|set winners number
+|-
+|res
+|none
+|restart and reset scores
+|-
+|skip
+|none
+|skip and reset scores
+|}
+
+{|
+| colspan="4"|Game mode: team
+|-
+|rowspan="8"|/team
+|limit
+|{number}
+|sets points limit
+|-
+|maxpoints
+|{number}
+|sets team max points
+|-
+|wu
+|{number}
+|warmup duration
+|-
+|fto
+|{mm:ss}
+|finish timeout
+|-
+|blue
+|login
+|set player to team blue
+|-
+|res
+|login
+|set player to team res
+|-
+|res
+|none
+|restart and reset scores
+|-
+|skip
+|none
+|skip and reset scores
+|}
+
+{|
+| colspan="4"|Script mode functions
+|-
+|rowspan="8"|/script
+|load
+|name.txt
+|loads a script to runtime
+|-
+|reload
+|name.txt
+|reloads a script
+|}
