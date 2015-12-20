@@ -75,6 +75,10 @@
 |{none}
 |restarts a map
 |-
+|replay
+|
+|queues the current map to replay
+|-
 |mode
 |(ta, rounds, cup, team, laps)
 |-
@@ -122,6 +126,10 @@
 |
 |shows server planets
 |-
+|saverecs
+|
+|Force the save of the records in the Database
+|-
 |pay
 |{login} {amount}
 |sends planets from server to login
@@ -133,6 +141,14 @@
 |help
 |
 |shows admin help window
+|-
+|votes
+|
+|shows config window for managing votes
+|-
+|cancel
+|
+|cancels the active vote
 |}
 
 {|
