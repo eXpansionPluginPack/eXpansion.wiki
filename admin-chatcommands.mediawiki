@@ -120,6 +120,7 @@
 |-
 |planets
 |
+|shows server planets
 |-
 |pay
 |{login} {amount}
@@ -127,6 +128,7 @@
 |-
 |shuffle
 |
+|randomizes the playlist
 |-
 |help
 |
