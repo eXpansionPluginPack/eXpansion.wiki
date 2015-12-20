@@ -1,39 +1,64 @@
 {|
+| colspan="4"|Map commands (available if mx-plugin is loaded)
+|-
+|rowspan="8"|/adm
+|add
+|{mx id}
+|download and add map to playlist
+|-
+|add
+|this
+|adds this map permanently (useful when map is only queued from mx)
+|-
+|trash
+|this
+|remove from playlist, delete map from disk 
+|-
+|remove
+|this
+|remove map from playlist, keep map on disk
+|-
+|remove
+|{number}
+|remove map id based on /list command
+|}
+
+{|
 | colspan="4"|Player commands
 |-
 |rowspan="12"|/adm
 |kick
-|login
+|{login}
 |-
 |ignore
-|login
+|{login}
 |-
 |unignore
-|login
+|{login}
 |-
 |quest
-|login
+|{login}
 |-
 |unguest
-|login
+|{login}
 |-
 |ban
-|login
+|{login}
 |-
 |unban
-|login
+|{login}
 |-
 |black
-|login
+|{login}
 |-
 |unblack
-|login
+|{login}
 |-
 |spec
-|login
+|{login}
 |-
 |play
-|login
+|{login}
 |-
 |}
 
@@ -43,18 +68,18 @@
 |-
 |rowspan="8"|/adm
 |skip
-|none
+|{none}
 |skips a map
 |-
 |res
-|none
+|{none}
 |restarts a map
 |-
 |mode
 |(ta, rounds, cup, team, laps)
 |-
 |er
-|none
+|{none}
 |ends the round
 |}
 
@@ -63,7 +88,7 @@
 |-
 |rowspan="8"|/adm
 |clear banlist
-|none
+|
 |-
 |clear blacklist
 |
@@ -90,21 +115,21 @@
 |-
 |rowspan="8"|/adm
 |netstat
-|none
+|
 |opens ip and ping infos
 |-
 |planets
-|none
+|
 |-
 |pay
 |{login} {amount}
 |sends planets from server to login
 |-
 |shuffle
-|none
+|
 |-
 |help
-|none
+|
 |shows admin help window
 |}
 
@@ -142,16 +167,16 @@
 |-
 |rowspan="8"|/adm
 |stop dedi
-|none
+|
 |-
 |stop exp
-|none
+|
 |-
 |restart exp
-|none
+|
 |-
 |settings
-|none
+|
 |}
 
 
@@ -160,11 +185,11 @@
 |-
 |rowspan="8"|/ta
 |limit
-|mm:ss
+|{mm:ss}
 |sets new timelimit
 |-
 |time
-|mm:ss
+|{mm:ss}
 |sets new timelimit
 |-
 |dynamic
@@ -172,7 +197,7 @@
 |sets dynamic timelimit (author time multiplier)
 |-
 |wu
-|mm:ss
+|{mm:ss}
 |warmup duration
 |}
 
@@ -181,7 +206,7 @@
 |-
 |rowspan="8"|/laps
 |limit
-|mm:ss
+|{mm:ss}
 |sets new timelimit
 |-
 |nb
@@ -189,7 +214,7 @@
 |sets new laps number
 |-
 |wu
-|mm:ss
+|{mm:ss}
 |warmup duration
 |}
 
@@ -206,15 +231,15 @@
 |sets if to use new rules
 |-
 |fto
-|mm:ss
+|{mm:ss}
 |set finish timeout
 |-
 |res
-|none
+|
 |restart and reset scores
 |-
 |skip
-|none
+|
 |skip and reset scores
 |}
 
@@ -235,11 +260,11 @@
 |set winners number
 |-
 |res
-|none
+|
 |restart and reset scores
 |-
 |skip
-|none
+|
 |skip and reset scores
 |}
 
@@ -264,19 +289,19 @@
 |finish timeout
 |-
 |blue
-|login
+|{login}
 |set player to team blue
 |-
 |res
-|login
+|{login}
 |set player to team res
 |-
 |res
-|none
+|
 |restart and reset scores
 |-
 |skip
-|none
+|
 |skip and reset scores
 |}
 
@@ -285,10 +310,10 @@
 |-
 |rowspan="8"|/script
 |load
-|name.txt
+|{name}.txt
 |loads a script to runtime
 |-
 |reload
-|name.txt
+|{name}.txt
 |reloads a script
 |}
