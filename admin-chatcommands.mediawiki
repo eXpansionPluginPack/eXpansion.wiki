@@ -277,6 +277,10 @@
 |{number}
 |set winners number
 |-
+|fto
+|{mm:ss}
+|finish timeout
+|-
 |res
 |
 |restart and reset scores
