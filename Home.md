@@ -5,7 +5,7 @@ Completing this will guide you thought setting up basic server environment for t
 <li> [[Install guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows]]
 <li> [[Install guide for Linux|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux]] 
 <li> [[Run multiple servers with same installation and database|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi]]
-<li> [[Install with composer|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-composer
+<li> [[Install with composer|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-composer]]
 
 ### Master Administrators
 These documents will help you as a master admin to understand how the add-on works and manages your server.
