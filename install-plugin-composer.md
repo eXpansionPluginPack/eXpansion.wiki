@@ -1,4 +1,6 @@
-# Install a new Plugin using Composer
+# Install a new Plugin
+
+## Using composer
 The best way to install a new plugin to eXpansion is by using composer. This means the plugin will be updated automatically the same way eXpansion is. 
 
 > Check [How to use AutoUpdate feature of eXpansion](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin---Using-&-Debug-AutoUpdate)
@@ -20,3 +22,18 @@ Just after this line add the new requirement and a comma, the requirment should 
 ```
 
 Then run the update procedure. 
+
+## Manually
+
+You might also download the plugin and put it in libraries/ManialivePlugins directory. 
+
+The plugin will tell you if you need to create a new directory in there. 
+
+# Enable the plugin
+Once the new plugin installes restart eXpansion
+```/admin manialive restart```
+
+Check the list of plugins 
+```/admin plugins``` 
+
+And start the plugin. 
