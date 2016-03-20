@@ -29,6 +29,8 @@ You might also download the plugin and put it in libraries/ManialivePlugins dire
 
 The plugin will tell you if you need to create a new directory in there. 
 
+If you do install a plugin this way it won't update automatically and you will need to fallow the updates.
+
 # Enable the plugin
 Once the new plugin installes restart eXpansion
 ```/admin manialive restart```
