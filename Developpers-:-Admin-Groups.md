@@ -14,7 +14,7 @@ A function is called by the user, you wan't to prevent it, and at the same time 
 #### Exemple
 ```
 public function matchSettings($login) {
-	if($this->callPublicMethod('ManiaLivePLugins\\eXpansion\\AdminGroups\\AdminGroups', 'getPermission', $login, Permission::game_settings')){
+	if (AdminGroups::hasPermission($login, Permission::game_settings)) {
 		$window = Gui\Windows\MatchSettings::Create($login);
 		$window->setTitle('Match Settings');
 		$window->centerOnScreen();
@@ -22,6 +22,7 @@ public function matchSettings($login) {
 		$window->show();
 	}
 }
+
 ```
 ### Check for user permissions
 Another thing you may want to do is hide a content if the player doesn't have the necessary permissions to see. In this case you wouldn't want to send a message to the user. In this case you will use the static hasPermission method.
