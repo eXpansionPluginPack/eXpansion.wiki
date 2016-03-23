@@ -56,7 +56,7 @@ Do exactly same for expansion databse.
 goto `c:\xampp\` and open **xampp-control.exe**, start both webserver and mysql.
 If webserver doesn't start on windows 10, google on how to disable build-in webserver for windows 10 :)
 
-5##. Connect to mysql admin panel and create 2 databases (xaseco and expansion)
+##5.Connect to mysql admin panel and create 2 databases (xaseco and expansion)
 after you've started the services, just click go to this address with your browser: http://127.0.0.1/phpmyadmin
 It shouldn't ask for credentials, but if it requires login, see xampp documents for default password, you will need this later on.
 
