@@ -25,6 +25,7 @@ These documents will help you as a master admin to understand how the add-on wor
 ### Advanced Configuration Guides
 <li> [Disable moving widgets, and force server administrator defined positions](https://github.com/eXpansionPluginPack/eXpansion/wiki/config-widgets)
 <li> [[Differences for Variable scopes: Global, Scoped and file|https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin-GlobalScopedUnserstand]]
+<li> [[Migrate database from xaseco2, when you have no cmd-line access at server|https://github.com/eXpansionPluginPack/eXpansion/wiki/migration-guide]]
 
 ### FAQ
 * **[eXpansion-won't-start-after-update](https://github.com/eXpansionPluginPack/eXpansion/wiki/Admin---Using-&-Debug-AutoUpdate#expansion-wont-start-after-update), what do I do?**
