@@ -11,7 +11,8 @@ Find file named `php.ini` and use Notepad++ to edit the file contents. You may a
 1. Remove semicolon(the `;`) from the start of the line, the text-color changes from green to black this means the option is enabled.
 1. Search for php_mysqli and remove the semicolon if any, do same for php_sqlite3
 1. Write following additional line at the end of the extensions:
-`extension=php_openssl.dll`
+`extension=php_openssl.dll` and 
+`extension=php_com_dotnet.dll`
 1. Save and close the editor for now.
 1. Next follow up to Setup Guide
 
