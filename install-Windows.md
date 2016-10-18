@@ -101,9 +101,9 @@ You might be wondering, but I haven't set up any plugins or anything? well don't
 
 Before running you need to make a last change. 
 Edit run.ini and fill in full path and php name:
-
-Windows:
-`phpPath=c:\xampp\php\php.exe`
+```
+phpPath=c:\xampp\php\php.exe
+``` 
 
 In case the batch file fails, you can always start eXpansion by doing new `start.bat` file.
 
