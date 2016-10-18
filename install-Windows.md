@@ -9,13 +9,17 @@ Find file named `php.ini` and use Notepad++ to edit the file contents. You may a
 
 1. Search for `php_curl` it should be somewhere near line 950.
 1. Remove semicolon(the `;`) from the start of the line, the text-color changes from green to black this means the option is enabled.
-1. Search for php_mysqli and remove the semicolon if any, do same for php_sqlite3
+1. Search for `php_mysqli` and remove the semicolon before the line.
 1. Write following additional line at the end of the extensions:
 `extension=php_openssl.dll` and 
 `extension=php_com_dotnet.dll`
 1. Save and close the editor for now.
 1. Next follow up to Setup Guide
 
+> All required extensions are:<br>
+> php_curl.dll, php_mbstring.dll, php_mysqli.dll, php_openssl.dll, php_com_dotnet.dll, php_sockets.dll
+> Optional:<br>
+> php_gd2.dll, php_xmlrpc.dll
 
 ## MySQL 
 
@@ -88,16 +92,16 @@ You might be wondering, but I haven't set up any plugins or anything? well don't
 
 ## Run 
 
-Before running you need to make a last change. Make copy of the run.default.bat and rename it as run.bat:
+Before running you need to make a last change. 
+Edit run.ini and fill in full path and php name:
 
-edit and replace 
-```
-php bootstrapper.php %*
-```
-by
+Windows:
+`phpPath=c:\xampp\php\php.exe`
+
+In case the batch file fails, you can always start eXpansion by doing new `start.bat` file.
+
 ```
 c:\xampp\php\php.exe bootstrapper.php %*
 ```
-or whatever path leads to your php executable. 
 
-Just double click on run.bat and you should be running a next generation controller :)
+Just double click on run.bat and you are set.
