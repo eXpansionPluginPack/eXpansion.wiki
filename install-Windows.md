@@ -80,9 +80,16 @@ database.username = 'exp_server1'
 database.password = '123456'         ;bad exemple
 database.database = 'exp_server1'
 ```
-Here you will only need to change `username`, `password`, and `database name`. If you have being fallowing this tutorial from the begining your username and database name should be `exp_server1`.
+Here you will only need to change `username`, `password`, and `database name`. 
+If you have followed this tutorial from the begining your username and database name should be `exp_server1`.
 
-Finally you need to add 1 master admin to your configuration. You will be able to add more admins in game. The admin added here is the 'God Admin' he can't be removed ingame. 
+If you're running old php (5.4-series) and you can't connect to database. It's been noticed that you may add this following line to database config, it will enable older mysql support (you need to load the extension too at php.ini).
+```
+database.type = 'MySQL'
+```
+
+Finally you need to add 1 master admin to your configuration. You will be able to add more admins in game.
+The admin added here is the 'Ultimate Admin' he can't be removed ingame. 
 ```
 manialive.admins[] = 'yourloginhere'
 ```
