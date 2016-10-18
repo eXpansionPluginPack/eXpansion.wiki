@@ -17,7 +17,7 @@ Find file named `php.ini` and use Notepad++ to edit the file contents. You may a
 1. Next follow up to Setup Guide
 
 > All required extensions are:<br>
-> php_curl.dll, php_mbstring.dll, php_mysqli.dll, php_openssl.dll, php_com_dotnet.dll, php_sockets.dll
+> php_curl.dll, php_mbstring.dll, php_mysqli.dll, php_openssl.dll, php_com_dotnet.dll, php_sockets.dll<br>
 > Optional:<br>
 > php_gd2.dll, php_xmlrpc.dll
 
