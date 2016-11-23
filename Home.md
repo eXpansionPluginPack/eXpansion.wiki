@@ -3,7 +3,8 @@
 ### Installation
 Completing this will guide you thought setting up basic server environment for the add-on to run. After finishing the installation tutorial, head on to Master Administrator guides, it's recommended to read and complete the first steps after installation!
 <li> [[Install guide for Windows|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-windows]]
-<li> [[Install guide for Linux|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux]] 
+<li> [[Install guide for Linux|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux]]
+<li> [[Install guide for Modern Linux (php7) |https://github.com/eXpansionPluginPack/eXpansion/wiki/install-linux2]]
 <li> [[Run multiple servers with same installation and database|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-multi]]
 <li> [[Install with composer|https://github.com/eXpansionPluginPack/eXpansion/wiki/install-composer]]
 
