@@ -50,6 +50,7 @@
 
 ### exp-ping Template
 ``` 
+curl -XPUT 'localhost:9200/_template/expansion_ping_1?pretty' -H 'Content-Type: application/json' -d'
 {
   "order": 0,
   "template": "expansion-ping-*",
@@ -68,10 +69,29 @@
               "index": "not_analyzed"
             }
           }
-        }
+        },
+	"version": {
+	    "type": "keyword"
+	},
+	"country": {
+	    "type": "keyword"
+	},
+	"game": {
+	    "type": "keyword"
+	},
+	"mysql_version": {
+	    "type": "keyword"
+	},
+	"title": {
+	    "type": "keyword"
+	},
+	"mode": {
+	    "type": "keyword"
+	}
       }
     }
   },
   "aliases": {}
 }
+'
 ``` 
